@@ -1,0 +1,7 @@
+const { getCartItems, addToCart } = require('../controller/cartController');
+
+const cartRouter = require('express').Router();
+
+cartRouter.post('/add', addToCart);
+cartRouter.get('/', getCartItems);
+module.exports = cartRouter;
